@@ -19,3 +19,9 @@ venv/
 # Database (if it contains real data)
 *.db
 *.sqlite3
+
+# Ignore JSON files
+*.json
+
+# Ignore YAML model files
+*.yml
