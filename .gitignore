@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# VS Code
+.vscode/
+
+# Runtime data
+data/*
+!data/.gitkeep
+
+# Virtual environment
+venv/
+.venv/
+
+# Environment variables
+.env
+
+# Database (if it contains real data)
+*.db
+*.sqlite3
